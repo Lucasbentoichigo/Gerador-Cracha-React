@@ -1,0 +1,177 @@
+.painel {
+    display: flex;
+    gap: 36px;
+    align-items: flex-start;
+    padding: 32px;
+    background: linear-gradient(180deg, rgba(124, 58, 237, 0.03), rgba(52, 152, 219, 0.02));
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.formulario h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.formulario label {
+    margin-top: 12px;
+    font-weight: 600;
+    color: var(--text-h);
+}
+
+.formulario input {
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition:
+        box-shadow 160ms ease,
+        border-color 160ms ease;
+}
+
+.formulario input:focus {
+    outline: none;
+    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.08);
+    border-color: var(--accent-border);
+}
+
+.formulario button {
+    margin-top: 8px;
+    padding: 10px 14px;
+    cursor: pointer;
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    transition:
+        transform 120ms ease,
+        box-shadow 120ms ease;
+}
+
+.formulario button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.buttonsRow {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.uploadBtn {
+    background-color: var(--accent);
+    color: #fff;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-weight: 600;
+}
+
+.uploadBtn:hover {
+    filter: brightness(1.05);
+}
+
+.cracha {
+    width: 260px;
+    height: 360px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    position: relative;
+}
+
+.topo {
+    background: linear-gradient(90deg, var(--accent), #3498db);
+    color: white;
+    text-align: center;
+    padding: 14px;
+    font-size: 0.78rem;
+    letter-spacing: 1px;
+}
+
+.furo {
+    width: 44px;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    margin: 0 auto 10px;
+    border-radius: 10px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.corpo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 18px 16px 56px;
+    text-align: center;
+}
+
+/* Reserva espaço para o rodapé absoluto */
+.corpo {
+    padding-bottom: 56px;
+}
+
+.foto {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 12px;
+    border: 3px solid #fff;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.placeholder {
+    width: 110px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #f3f4f6, #eef2ff);
+    color: var(--text);
+    border-radius: 50%;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.nomeExibido {
+    font-size: 1.3rem;
+    margin: 0;
+    color: var(--text-h);
+    word-break: break-word;
+}
+
+.cargoExibido {
+    color: var(--text);
+    font-style: italic;
+    margin-top: 8px;
+}
+
+.rodape {
+    background-color: #10b981;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-weight: 800;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}

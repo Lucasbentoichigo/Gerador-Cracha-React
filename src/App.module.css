@@ -1,0 +1,49 @@
+.appContainer {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.header {
+    background: linear-gradient(90deg, rgba(124, 58, 237, 0.08), rgba(52, 152, 219, 0.04));
+    padding: 2rem 1.5rem;
+    text-align: center;
+    box-shadow: var(--shadow);
+    border-radius: 12px;
+}
+
+.header h1 {
+    color: var(--text-h);
+    margin: 0;
+    font-size: 1.75rem;
+}
+
+.header p {
+    color: var(--text);
+    margin-top: 0.5rem;
+    opacity: 0.9;
+}
+
+.mainContent {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 24px;
+}
+
+.footer {
+    text-align: center;
+    padding: 1rem;
+    color: var(--text);
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Responsividade básica */
+@media (max-width: 768px) {
+  .mainContent {
+    align-items: center;
+  }
+}
